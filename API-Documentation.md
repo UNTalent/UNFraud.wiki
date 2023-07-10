@@ -1,10 +1,14 @@
-# UNFraud
+# Disclaimer
 
-## API documentation
+The data returned by this API is provided on an "as is" basis, without any form of warranty, whether expressed or implied, including but not limited to warranties of accuracy, completeness, or reliability. 
 
-### Endpoints
+The authors of the API shall not be held liable for any claims, damages, or other liabilities arising from, connected with, or resulting from the use or misuse of the data. 
 
-#### GET `/api/ratings`
+This applies to any kind of claim, whether it be contractual, tortious, or otherwise.
+
+# Endpoints
+
+## GET `/api/ratings`
 
 Displays the list of all ratings available.
 
@@ -22,7 +26,7 @@ Displays the list of all ratings available.
 }
 ```
 
-#### GET `/api/check/{DOMAIN|EMAIL}`
+## GET `/api/check/{DOMAIN|EMAIL}`
 
 Returns the rating for an email address or a domain name (an url without path).
 
